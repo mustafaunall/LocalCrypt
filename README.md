@@ -21,7 +21,8 @@
 </p>
 
 <p>
-  <a href="https://github.com/mustafaunall/LocalCrypt/releases/latest/download/index.html"><b>⬇️ Download index.html</b></a>
+  <a href="https://mustafaunall.github.io/LocalCrypt/"><b>🚀 Open the app</b></a>
+  &nbsp;·&nbsp; <a href="https://github.com/mustafaunall/LocalCrypt/releases/latest/download/index.html"><b>⬇️ Download index.html</b></a>
   &nbsp;·&nbsp; <a href="#-usage">Usage</a>
   &nbsp;·&nbsp; <a href="#-how-it-works">How it works</a>
   &nbsp;·&nbsp; <a href="#%EF%B8%8F-security-status">Security</a>
@@ -59,7 +60,7 @@ No server, no account, no install. Open `index.html` in any modern browser, type
 
 ## 🚀 Usage
 
-1. Open `index.html` in Chrome, Safari, Firefox, or Edge. Double-click is enough. If you use a hosted copy, you can install it from the browser's address bar or share menu.
+1. Open `index.html` in Chrome, Safari, Firefox, or Edge. Double-click is enough. The hosted copy at [mustafaunall.github.io/LocalCrypt](https://mustafaunall.github.io/LocalCrypt/) runs the same file and can be installed from the browser's address bar or share menu. If you would rather not trust a host, download `index.html` and open it from disk.
 2. Pick **Encrypt** or **Decrypt**, then **Text** or **File**.
 3. Enter the password (twice when encrypting) and press the button.
 
